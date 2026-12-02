@@ -29,7 +29,7 @@
 
 ## Não edite aqui
 
-Este repositório é **gerado** a partir da pasta `site/` do repositório privado `bkservicoss/bkwebbuilder`. Toda publicação apaga e recopia o conteúdo. Para mudar algo, altere lá e faça push na `main`.
+Este repositório é **gerado** a partir da pasta `site/` do repositório privado `bkservicoss/bkwebbuilder-app`. Toda publicação apaga e recopia o conteúdo. Para mudar algo, altere lá e faça push na `main`.
 
 ---
 
