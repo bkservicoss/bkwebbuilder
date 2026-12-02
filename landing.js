@@ -4,6 +4,7 @@
 import { SUPABASE_URL, SUPABASE_CHAVE_PUBLICA, AREA } from './painel/config.js';
 import { PACOTES as PACOTES_PADRAO, ADICIONAIS as ADICIONAIS_PADRAO } from './pacotes-padrao.js';
 import { limparHTML, limparCSS } from './sanitizar.js';
+import { iniciarCanteiro, operarioDaBarra } from './canteiro.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -88,6 +89,7 @@ function iniciarPacotes() {
 // ---------- cabeçalho: progresso, seção ativa e menu ----------
 function iniciarCabecalho() {
   const progresso = $('#progresso');
+  if (progresso && !reduzido) progresso.innerHTML = operarioDaBarra();
   addEventListener('scroll', () => {
     const max = document.documentElement.scrollHeight - innerHeight;
     if (progresso) progresso.style.width = `${max > 0 ? (scrollY / max) * 100 : 0}%`;
@@ -245,6 +247,7 @@ function iniciarFormulario() {
 await carregarPublicado();
 document.documentElement.classList.remove('carregando');
 iniciarCabecalho();
+iniciarCanteiro({ reduzido });
 iniciarPacotes();
 await iniciarVitrine();
 iniciarEfeitos();
