@@ -180,3 +180,12 @@ p { margin: 0; }
   .faixa > div, .carta { animation: none; }
   .js .revelar { opacity: 1; transform: none; transition: none; }
 }
+
+/* Conheça a BK Serviços & Sistemas */
+.bk-mae-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; }
+.bk-mae-logo { display: flex; justify-content: center; }
+.bk-mae-logo img { width: min(100%, 360px); height: auto; display: block; }
+.bk-mae-txt p { color: var(--mut); }
+.bk-mae-txt h2 { margin-bottom: 16px; }
+.bk-mae-nota { font-size: 15px; margin: 0 0 24px; }
+@media (max-width: 860px) { .bk-mae-in { grid-template-columns: minmax(0, 1fr); gap: 28px; } .bk-mae-logo img { width: min(80%, 320px); } }
