@@ -5,6 +5,7 @@
 // nada de marcas, depoimentos ou números reais inventados. Exceção: os modelos do Bernardo Leite são os
 // sites da própria BK (gerados por ferramentas/gerar_modelos_bk.py em site/painel/modelos/bernardo-leite.js).
 import { MODELOS_BERNARDO_LEITE } from './modelos/bernardo-leite.js';
+import { MODELOS_ALICIA_DI_MARTINO } from './modelos/alicia-di-martino.js';
 
 export const PSEUDONIMOS_PADRAO = [
   {
@@ -16,6 +17,11 @@ export const PSEUDONIMOS_PADRAO = [
     nome: 'Bernardo Leite',
     estilo: 'Modelos da BK Serviços & Sistemas: os sites da própria BK e das suas marcas (BK Serviços, BK Storyworks), prontos para servir de base a novos sites da casa.',
     cor: '#E47800',
+  },
+  {
+    nome: 'Alicia Di Martino',
+    estilo: 'Landings de lançamento de jogos e aplicativos: tela de carregamento, herói com artes em rotação, botões das lojas, trailer, história com personagens, notícias datadas, ficha do app, redes oficiais e rodapé com selos. Visual noturno, azul elétrico e títulos em itálico.',
+    cor: '#007AFF',
   },
 ];
 
@@ -295,4 +301,5 @@ export const MODELOS_PADRAO = [
     vitrine: true,
   },
   ...MODELOS_BERNARDO_LEITE,
+  ...MODELOS_ALICIA_DI_MARTINO,
 ];
