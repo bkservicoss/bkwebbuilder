@@ -18,6 +18,7 @@ Projeto da BK Serviços & Sistemas.
 - `painel/` ERP (Construtor, Modelos, Financeiro, Administrativo), com o GrapesJS em `painel/vendor/`.
 - `s/` visualizador dos sites publicados e das prévias de modelos.
 - `.nojekyll` faz o Pages servir os arquivos como estão.
+- `.github/` (só aqui, não vem do `bkwebbuilder-app`): rotina **Prévia do WhatsApp** (`workflows/divulgacao.yml` + `divulgacao.py`), que a cada 30 min grava no `index.html` a prévia editada na Área da Equipe da BK. A publicação não apaga essa pasta.
 
 ## Segurança
 - Este repositório é **público**. Aqui só pode existir a chave **pública** do Supabase (em `painel/config.js`). Nunca colocar tokens, chaves de e-mail ou a chave secreta do Supabase.
