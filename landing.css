@@ -44,6 +44,9 @@ p { margin: 0; }
 .menu a:hover, .menu a.ativo { color: var(--branco); }
 .equipe { text-decoration: none; font: 700 14px var(--txt); padding: 9px 16px; border: 2px solid var(--laranja); border-radius: 999px; color: var(--branco); }
 .equipe:hover { background: var(--laranja); color: var(--grafite); }
+/* link para a BK Serviços, presente na barra de todos os sites da BK */
+.bk-link { text-decoration: none; font: 600 14px var(--txt); color: var(--ambar); white-space: nowrap; padding-left: 20px; border-left: 1px solid rgba(255,255,255,.18); }
+.bk-link:hover { color: var(--branco); }
 .hamburguer { display: none; margin-left: auto; background: none; border: 0; padding: 8px; cursor: pointer; }
 .hamburguer span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; }
 .menu-movel { display: flex; flex-direction: column; padding: 8px max(5vw, 18px) 18px; gap: 4px; }
@@ -181,7 +184,7 @@ p { margin: 0; }
 .revelar.d1 { transition-delay: .12s; } .revelar.d2 { transition-delay: .24s; } .revelar.d3 { transition-delay: .36s; }
 
 @media (max-width: 960px) {
-  .menu, .equipe { display: none; }
+  .menu, .equipe, .bk-link { display: none; }
   .hamburguer { display: block; }
   .heroi { height: 260vh; }
   .heroi-palco { padding-top: 64px; justify-content: center; }
