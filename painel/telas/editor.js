@@ -5,6 +5,7 @@ import pt from '../vendor/grapesjs/pt.mjs';
 import { limparHTML, limparCSS } from '../../sanitizar.js';
 import { urlFontes } from '../../s/runtime.js';
 import { BUCKET } from '../config.js';
+import { extrasBK } from './designer-extras.js';
 
 const BASE_SITES = new URL('../s/', location.href).href.split('#')[0];
 const TAM_MAX_IMAGEM = 3 * 1024 * 1024;
@@ -150,6 +151,7 @@ export function abrirEditor(box, opcoes) {
       components: html,
       style: css,
       storageManager: false,
+      plugins: [(ed) => extrasBK(ed, { aviso, marcarSujo })],
       i18n: { locale: 'pt', detectLocale: false, messages: { pt } },
       canvas: { styles: [...(fontes ? [fontes] : []), `${BASE_SITES}blocos.css`] },
       deviceManager: { devices: [

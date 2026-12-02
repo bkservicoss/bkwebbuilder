@@ -222,3 +222,13 @@ p { margin: 0; }
 .bk-mae-txt h2 { margin-bottom: 16px; }
 .bk-mae-nota { font-size: 15px; margin: 0 0 24px; }
 @media (max-width: 860px) { .bk-mae-in { grid-template-columns: minmax(0, 1fr); gap: 28px; } .bk-mae-logo img { width: min(80%, 320px); } }
+
+/* Botão de rede social (modelo "FALE AGORA por WhatsApp"): texto, cores e rede editáveis no Designer */
+.bk-social { display: inline-flex; align-items: center; gap: 12px; min-height: 58px; padding: 5px 28px 5px 5px; border-radius: 999px; background-color: #25D366; color: #FFFFFF; text-decoration: none; line-height: 1; box-shadow: 0 10px 24px -12px rgba(0,0,0,.55); transition: transform .2s, filter .2s; vertical-align: middle; }
+.bk-social:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.bk-social-ico { flex: none; width: 48px; height: 48px; border-radius: 50%; background: #FFFFFF; color: #25D366; display: grid; place-items: center; }
+.bk-social-ico svg { width: 28px; height: 28px; display: block; }
+.bk-social-txt { display: flex; flex-direction: column; gap: 4px; text-align: left; }
+.bk-social-txt b { font: italic 800 19px/1 Montserrat, 'Arial Narrow', Arial, sans-serif; text-transform: uppercase; letter-spacing: .01em; }
+.bk-social-txt small { font: 700 14px/1.05 Inter, Arial, sans-serif; }
+@media (prefers-reduced-motion: reduce) { .bk-social { transition: none; } .bk-social:hover { transform: none; } }
