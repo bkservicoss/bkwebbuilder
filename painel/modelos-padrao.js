@@ -6,6 +6,7 @@
 // sites da própria BK (gerados por ferramentas/gerar_modelos_bk.py em site/painel/modelos/bernardo-leite.js).
 import { MODELOS_BERNARDO_LEITE } from './modelos/bernardo-leite.js';
 import { MODELOS_ALICIA_DI_MARTINO } from './modelos/alicia-di-martino.js';
+import { MODELOS_GABRIELA_PATRICIA } from './modelos/gabriela-patricia.js';
 
 export const PSEUDONIMOS_PADRAO = [
   {
@@ -22,6 +23,11 @@ export const PSEUDONIMOS_PADRAO = [
     nome: 'Alicia Di Martino',
     estilo: 'Landings de lançamento de jogos e aplicativos: tela de carregamento, herói com artes em rotação, botões das lojas, trailer, história com personagens, notícias datadas, ficha do app, redes oficiais e rodapé com selos. Visual noturno, azul elétrico e títulos em itálico.',
     cor: '#007AFF',
+  },
+  {
+    nome: 'Gabriela Patricia',
+    estilo: 'Sites de festas: plataformas de convite e organização e o site da própria festa. Seções que alternam roxo-escuro e claro, jornada passo a passo com celulares de demonstração, recursos em cartões, tipos de festa, confirmação de presença pelo WhatsApp e perguntas em sanfona. Confete, balões e cores alegres.',
+    cor: '#EF4B2C',
   },
 ];
 
@@ -302,4 +308,5 @@ export const MODELOS_PADRAO = [
   },
   ...MODELOS_BERNARDO_LEITE,
   ...MODELOS_ALICIA_DI_MARTINO,
+  ...MODELOS_GABRIELA_PATRICIA,
 ];
